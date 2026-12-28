@@ -1,0 +1,2 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+{{T01}},{{wave_or_All}},{{phase}},{{task}},{{Client|TalentBridge|Both}},{{YYYY-MM-DD}},{{YYYY-MM-DD}},{{ids_separated_by_semicolons_or_empty}},{{short_note_or_empty}}

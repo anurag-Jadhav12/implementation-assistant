@@ -1,0 +1,62 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,W1,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Kickoff date per guide rule 7 (TalentBridge closed 24 Dec–1 Jan)
+T02,W1,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,Same day as kickoff (guide rule 7)
+T03,W1,Kickoff,Send branding assets,Client,2027-01-07,2027-01-13,T02,COMPRESSED; due moved from guide date 2027-01-04 (not reachable)
+T04,W1,Kickoff,Send recruiter list and user roles (incl. country grad recruiters and UAT testers),Client,2027-01-07,2027-01-11,T02,COMPRESSED
+T05,W1,Configuration,Configure branding and candidate pages (one global brand),TalentBridge,2027-01-14,2027-01-20,T03,COMPRESSED; due moved from guide date 2027-01-11 (not reachable)
+T06,W1,Configuration,Agree assessment content and scoring (numerical reasoning; logical reasoning; case study; one-way video interview),Both,2027-01-07,2027-01-11,T01,COMPRESSED
+T07,W1,Configuration,Build assessments,TalentBridge,2027-01-12,2027-01-18,T06,
+T08,W1,Configuration,Configure candidate email templates,TalentBridge,2027-01-21,2027-01-25,T05,Starts after dependencies are due; due moved from guide date 2027-01-18 (not reachable)
+T09,W1,Configuration,Approve email texts (EN base language),Client,2027-01-26,2027-02-01,T08,Starts after dependencies are due; due moved from guide date 2027-01-25 (not reachable)
+T10,W1,Integration,Provide Strandpoint ATS sandbox access and technical contact,Client,2027-01-07,2027-01-11,T01,COMPRESSED
+T11,W1,Integration,Configure Strandpoint ATS integration,TalentBridge,2027-01-12,2027-01-25,T10,
+T12,W1,Integration,End-to-end integration test,Both,2027-01-26,2027-02-01,T11,
+T13,W1,Testing,User acceptance testing (client tests everything),Client,2027-02-02,2027-02-08,T07;T09;T12;T21,
+T14,W1,Testing,Fix testing feedback,TalentBridge,2027-02-09,2027-02-15,T13,
+T15,W1,Testing,Final sign-off and go / no-go,Both,2027-02-22,2027-02-22,T14;T22;T23,
+T16,W1,Training,Recruiter training – UK & Ireland,TalentBridge,2027-02-18,2027-02-22,T04;T07,
+T17,W1,Go-live,Go-live – W1 (UK & Ireland),Both,2027-03-01,2027-03-01,T15;T16,
+T18,W1,Hypercare,Daily check-ins in the first week,TalentBridge,2027-03-02,2027-03-08,T17,
+T19,W1,Handover,Handover meeting to Customer Success Manager,Both,2027-03-15,2027-03-15,T18,
+T20,W1,Branding,Record welcome video – UK & Ireland,Client,2027-01-12,2027-01-18,T02,One video per country (notes); who produces it to confirm
+T21,W1,Branding,Review welcome video – UK & Ireland,TalentBridge,2027-01-21,2027-01-25,T20,
+T22,W1,Content sign-off,Partners review and sign off case study content,Client,2027-01-19,2027-02-15,T07,Notes give no duration ('it can take a while') – review window to confirm
+T23,W1,Benchmark,Benchmark: ~50 current analysts take the tests,Client,2027-01-19,2027-02-15,T07,Window to confirm with client
+T24,W2,Configuration,Agree assessment content and scoring – W2 (incl. local-language video interview questions),Both,2027-03-02,2027-03-15,T01,
+T25,W2,Configuration,Build assessments – W2,TalentBridge,2027-03-16,2027-03-22,T24,
+T26,W2,Configuration,Configure candidate email templates – W2,TalentBridge,2027-03-18,2027-03-22,T05,
+T27,W2,Configuration,Approve email texts (EN base) – W2,Client,2027-03-23,2027-03-29,T26,
+T28,W2,Translation,Translate candidate texts – DE,TalentBridge,2027-03-30,2027-04-05,T27,Starts after dependencies are due; due moved from guide date 2027-03-29 (not reachable)
+T29,W2,Translation,Translate candidate texts – NL,TalentBridge,2027-03-30,2027-04-05,T27,Starts after dependencies are due; due moved from guide date 2027-03-29 (not reachable)
+T30,W2,Translation,Translate candidate texts – FR,TalentBridge,2027-03-30,2027-04-05,T27,Starts after dependencies are due; due moved from guide date 2027-03-29 (not reachable)
+T31,W2,Translation,Review translation – DE,Client,2027-04-06,2027-04-12,T28,Starts after dependencies are due; due moved from guide date 2027-04-05 (not reachable)
+T32,W2,Translation,Review translation – NL,Client,2027-04-06,2027-04-12,T29,Starts after dependencies are due; due moved from guide date 2027-04-05 (not reachable)
+T33,W2,Translation,Review translation – FR,Client,2027-04-06,2027-04-12,T30,Starts after dependencies are due; due moved from guide date 2027-04-05 (not reachable)
+T34,W2,Branding,Record welcome videos – Germany; Netherlands; Belgium,Client,2027-03-16,2027-03-22,T02,One video per country (notes); who produces them to confirm
+T35,W2,Branding,Review welcome videos – Germany; Netherlands; Belgium,TalentBridge,2027-03-25,2027-03-29,T34,
+T36,W2,Testing,User acceptance testing – W2,Client,2027-04-13,2027-04-19,T25;T27;T31;T32;T33;T35,Starts after dependencies are due; due moved from guide date 2027-04-12 (not reachable)
+T37,W2,Testing,Fix testing feedback – W2,TalentBridge,2027-04-20,2027-04-26,T36,Starts after dependencies are due; due moved from guide date 2027-04-19 (not reachable)
+T38,W2,Testing,Final sign-off and go / no-go – W2,Both,2027-04-27,2027-04-27,T37,Starts after dependencies are due; due moved from guide date 2027-04-26 (not reachable)
+T39,W2,Training,Recruiter training – Germany; Netherlands; Belgium,TalentBridge,2027-04-22,2027-04-26,T04;T25,
+T40,W2,Go-live,Go-live – W2 (Germany; Netherlands; Belgium),Both,2027-05-03,2027-05-03,T38;T39,
+T41,W2,Hypercare,Daily check-ins in the first week – W2,TalentBridge,2027-05-04,2027-05-10,T40,
+T42,W3,Configuration,Agree assessment content and scoring – W3 (incl. local-language video interview questions),Both,G3-8w-4d,G3-7w,T01,Wave 3 go-live date to confirm (notes: 'september-ish'; date TBC). Dates relative to G3; d = working days
+T43,W3,Configuration,Build assessments – W3,TalentBridge,G3-6w-4d,G3-6w,T42,
+T44,W3,Configuration,Configure candidate email templates – W3,TalentBridge,G3-6w-2d,G3-6w,T05,
+T45,W3,Configuration,Approve email texts (EN base) – W3,Client,G3-5w-4d,G3-5w,T44,
+T46,W3,Translation,Translate candidate texts – ES,TalentBridge,G3-4w-4d,G3-4w,T45,Shifted to start after dependencies; guide due G3-5w
+T47,W3,Translation,Translate candidate texts – IT,TalentBridge,G3-4w-4d,G3-4w,T45,Shifted to start after dependencies; guide due G3-5w
+T48,W3,Translation,Translate candidate texts – PL,TalentBridge,G3-4w-4d,G3-4w,T45,Shifted to start after dependencies; guide due G3-5w
+T49,W3,Translation,Translate candidate texts – SV,TalentBridge,G3-4w-4d,G3-4w,T45,Shifted to start after dependencies; guide due G3-5w
+T50,W3,Translation,Review translation – ES,Client,G3-3w-4d,G3-3w,T46,Shifted to start after dependencies; guide due G3-4w
+T51,W3,Translation,Review translation – IT,Client,G3-3w-4d,G3-3w,T47,Shifted to start after dependencies; guide due G3-4w
+T52,W3,Translation,Review translation – PL,Client,G3-3w-4d,G3-3w,T48,Shifted to start after dependencies; guide due G3-4w
+T53,W3,Translation,Review translation – SV,Client,G3-3w-4d,G3-3w,T49,Shifted to start after dependencies; guide due G3-4w
+T54,W3,Branding,Record welcome videos – Spain; Italy; Poland; Sweden,Client,G3-6w-4d,G3-6w,T02,One video per country (notes); who produces them to confirm
+T55,W3,Branding,Review welcome videos – Spain; Italy; Poland; Sweden,TalentBridge,G3-5w-2d,G3-5w,T54,
+T56,W3,Testing,User acceptance testing – W3,Client,G3-2w-4d,G3-2w,T43;T45;T50;T51;T52;T53;T55,Shifted to start after dependencies; guide due G3-3w
+T57,W3,Testing,Fix testing feedback – W3,TalentBridge,G3-1w-4d,G3-1w,T56,Shifted to start after dependencies; guide due G3-2w
+T58,W3,Testing,Final sign-off and go / no-go – W3,Both,G3-4d,G3-4d,T57,Shifted to start after dependencies; guide due G3-1w
+T59,W3,Training,Recruiter training – Spain; Italy; Poland; Sweden,TalentBridge,G3-1w-2d,G3-1w,T04;T43,
+T60,W3,Go-live,Go-live – W3 (Spain; Italy; Poland; Sweden),Both,G3,G3,T58;T59,
+T61,W3,Hypercare,Daily check-ins in the first week – W3,TalentBridge,G3+1d,G3+1w,T60,

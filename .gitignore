@@ -1,0 +1,11 @@
+# Mac system files
+.DS_Store
+
+# Personal Claude Code settings (stay on your computer, never on GitHub)
+.claude/settings.local.json
+
+# Editor and temporary files
+.vscode/
+.idea/
+*.swp
+*.tmp

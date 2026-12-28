@@ -1,0 +1,58 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Wave 3 go-live date to confirm (planned on G3)
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T03,All,Kickoff,Send branding assets,Client,2027-01-07,2027-01-12,T02,COMPRESSED (was 5 days); one global brand
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-01-07,2027-01-12,T02,COMPRESSED (was 5 days); include each country grad recruiter
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-01-13,2027-01-18,T03,COMPRESSED (was 5 days)
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-01-07,2027-01-15,T01,COMPRESSED (was 10 days); numerical reasoning – logical reasoning – case study – one-way video interview
+T07,All,Configuration,Build assessments,TalentBridge,2027-01-18,2027-01-21,T06,COMPRESSED (was 5 days)
+T08,W1,Configuration,Configure candidate email templates,TalentBridge,2027-01-19,2027-01-20,T05,COMPRESSED (was 3 days)
+T09,W1,Configuration,Approve email texts (base language: English),Client,2027-01-21,2027-01-26,T08,COMPRESSED (was 5 days)
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-01-07,2027-01-12,T01,COMPRESSED (was 5 days); Strandpoint ATS – Felix Boateng
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-01-13,2027-01-21,T10,COMPRESSED (was 10 days); built once for all waves
+T12,All,Integration,End-to-end integration test,Both,2027-01-22,2027-01-27,T11,COMPRESSED (was 5 days)
+T20,W1,Configuration,Record videos (welcome videos – UK and Ireland),Client,2027-01-18,2027-01-26,T06,COMPRESSED (was 10 days); default duration – confirm with client
+T21,W1,Configuration,Add videos to candidate pages (UK and Ireland),TalentBridge,2027-01-27,2027-01-28,T20;T07,COMPRESSED (was 3 days)
+T13,W1,Testing,User acceptance testing (client tests everything),Client,2027-02-02,2027-02-08,T07;T09;T12;T21,
+T14,W1,Testing,Fix testing feedback,TalentBridge,2027-02-09,2027-02-15,T13,
+T22,W1,Testing,Partners sign-off – case study content,Client,2027-02-02,2027-02-15,T07,default duration – confirm with client; partners are busy (see risks.md R2)
+T23,W1,Testing,Run benchmark group (~50 current analysts),Client,2027-02-02,2027-02-15,T07,default duration – confirm with client
+T15,W1,Testing,Final sign-off and go / no-go,Both,2027-02-22,2027-02-22,T14;T22;T23,
+T16,W1,Training,Recruiter training,TalentBridge,2027-02-18,2027-02-22,T04;T07,
+T17,W1,Go-live,Go-live,Both,2027-03-01,2027-03-01,T15;T16,Wave 1 go-live – UK and Ireland
+T18,W1,Hypercare,Daily check-ins in the first week,TalentBridge,2027-03-02,2027-03-08,T17,
+T19,W1,Handover,Handover meeting to Customer Success Manager,Both,2027-03-15,2027-03-15,T18,Once – after wave 1
+W2-T08,W2,Configuration,Configure candidate email templates,TalentBridge,2027-03-18,2027-03-22,T05,New languages DE – NL – FR
+W2-T09,W2,Configuration,Approve email texts (base language: English),Client,2027-03-23,2027-03-29,W2-T08,
+W2-T24,W2,Configuration,Translate candidate texts – German,TalentBridge,2027-03-23,2027-03-29,W2-T08,late changes to base text must be re-translated
+W2-T25,W2,Configuration,Review translation – German,Client,2027-03-30,2027-04-05,W2-T24;W2-T09,
+W2-T26,W2,Configuration,Translate candidate texts – Dutch,TalentBridge,2027-03-23,2027-03-29,W2-T08,late changes to base text must be re-translated; Netherlands and Belgium
+W2-T27,W2,Configuration,Review translation – Dutch,Client,2027-03-30,2027-04-05,W2-T26;W2-T09,
+W2-T28,W2,Configuration,Translate candidate texts – French,TalentBridge,2027-03-23,2027-03-29,W2-T08,late changes to base text must be re-translated; Belgium
+W2-T29,W2,Configuration,Review translation – French,Client,2027-03-30,2027-04-05,W2-T28;W2-T09,
+W2-T20,W2,Configuration,Record videos (welcome videos – Germany; Netherlands; Belgium),Client,2027-03-16,2027-03-29,T06,default duration – confirm with client
+W2-T21,W2,Configuration,Add videos to candidate pages (Germany; Netherlands; Belgium),TalentBridge,2027-04-01,2027-04-05,W2-T20;T07,
+W2-T13,W2,Testing,User acceptance testing (client tests everything),Client,2027-04-06,2027-04-12,T07;W2-T09;T12;W2-T25;W2-T27;W2-T29;W2-T21,
+W2-T14,W2,Testing,Fix testing feedback,TalentBridge,2027-04-13,2027-04-19,W2-T13,
+W2-T15,W2,Testing,Final sign-off and go / no-go,Both,2027-04-26,2027-04-26,W2-T14,
+W2-T16,W2,Training,Recruiter training,TalentBridge,2027-04-22,2027-04-26,T04;T07,
+W2-T17,W2,Go-live,Go-live,Both,2027-05-03,2027-05-03,W2-T15;W2-T16,Wave 2 go-live – Germany; Netherlands; Belgium
+W2-T18,W2,Hypercare,Daily check-ins in the first week,TalentBridge,2027-05-04,2027-05-10,W2-T17,
+W3-T08,W3,Configuration,Configure candidate email templates,TalentBridge,G3-6w-2d,G3-6w,T05,New languages ES – IT – PL – SV
+W3-T09,W3,Configuration,Approve email texts (base language: English),Client,G3-5w-4d,G3-5w,W3-T08,
+W3-T30,W3,Configuration,Translate candidate texts – Spanish,TalentBridge,G3-5w-4d,G3-5w,W3-T08,late changes to base text must be re-translated
+W3-T31,W3,Configuration,Review translation – Spanish,Client,G3-4w-4d,G3-4w,W3-T30;W3-T09,
+W3-T32,W3,Configuration,Translate candidate texts – Italian,TalentBridge,G3-5w-4d,G3-5w,W3-T08,late changes to base text must be re-translated
+W3-T33,W3,Configuration,Review translation – Italian,Client,G3-4w-4d,G3-4w,W3-T32;W3-T09,
+W3-T34,W3,Configuration,Translate candidate texts – Polish,TalentBridge,G3-5w-4d,G3-5w,W3-T08,late changes to base text must be re-translated
+W3-T35,W3,Configuration,Review translation – Polish,Client,G3-4w-4d,G3-4w,W3-T34;W3-T09,
+W3-T36,W3,Configuration,Translate candidate texts – Swedish,TalentBridge,G3-5w-4d,G3-5w,W3-T08,late changes to base text must be re-translated
+W3-T37,W3,Configuration,Review translation – Swedish,Client,G3-4w-4d,G3-4w,W3-T36;W3-T09,
+W3-T20,W3,Configuration,Record videos (welcome videos – Spain; Italy; Poland; Sweden),Client,G3-5w-9d,G3-5w,T06,default duration – confirm with client
+W3-T21,W3,Configuration,Add videos to candidate pages (Spain; Italy; Poland; Sweden),TalentBridge,G3-4w-2d,G3-4w,W3-T20;T07,
+W3-T13,W3,Testing,User acceptance testing (client tests everything),Client,G3-3w-4d,G3-3w,T07;W3-T09;T12;W3-T31;W3-T33;W3-T35;W3-T37;W3-T21,
+W3-T14,W3,Testing,Fix testing feedback,TalentBridge,G3-2w-4d,G3-2w,W3-T13,
+W3-T15,W3,Testing,Final sign-off and go / no-go,Both,G3-1w,G3-1w,W3-T14,
+W3-T16,W3,Training,Recruiter training,TalentBridge,G3-1w-2d,G3-1w,T04;T07,
+W3-T17,W3,Go-live,Go-live,Both,G3,G3,W3-T15;W3-T16,Go-live date to confirm – "september-ish"
+W3-T18,W3,Hypercare,Daily check-ins in the first week,TalentBridge,G3+1w-4d,G3+1w,W3-T17,

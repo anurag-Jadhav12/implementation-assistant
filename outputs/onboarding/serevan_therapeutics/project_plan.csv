@@ -1,0 +1,27 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T20,All,Kickoff,Complete security questionnaire,Both,2027-01-20,2027-02-09,T01,~180 questions from DPO; default duration – confirm with client; must be done before any candidate data goes in
+T21,All,Kickoff,Sign data processing agreement,Client,2027-01-13,2027-02-09,T01,20 days = upper estimate from notes (legal says 2–4 weeks); must be signed before configuration starts
+T22,All,Integration,Confirm which ATS and integration needs,Client,2027-02-03,2027-02-09,T01,Corvel Talent Suite – custom setup; integration might be tricky
+T03,All,Kickoff,Send branding assets,Client,2027-02-03,2027-02-09,T02,
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-02-10,2027-02-16,T02,~60 recruiters and hiring managers
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-02-10,2027-02-16,T03;T20;T21,
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-02-03,2027-02-16,T01,Coding test (IT); scientific reasoning test + structured video interview (clinical); no AI scoring on video
+T07,All,Configuration,Build assessments,TalentBridge,2027-02-17,2027-02-23,T06;T20;T21,
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-02-19,2027-02-23,T05,
+T09,All,Configuration,Approve email texts (English),Client,2027-02-24,2027-03-02,T08,
+T23,All,Configuration,Translate candidate texts – French,TalentBridge,2027-02-24,2027-03-02,T08,CONDITIONAL – client decides in January; late changes to base text must be re-translated
+T24,All,Configuration,Review translation – French,Client,2027-03-03,2027-03-09,T23;T09,CONDITIONAL – client decides in January
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-02-10,2027-02-16,T01;T22,
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-02-17,2027-03-02,T10;T20;T21,
+T12,All,Integration,End-to-end integration test,Both,2027-03-03,2027-03-09,T11,
+T25,All,Integration,Set up SSO,Both,2027-03-03,2027-03-09,T04,IT contact Niamh Gallagher
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-03-10,2027-03-16,T07;T09;T12;T24;T25,
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-03-17,2027-03-23,T13,
+T26,All,Testing,QA sign-off – assessments; emails and translations,Client,2027-03-10,2027-03-23,T07;T09;T24,10 days from notes (QA needs 2 weeks); no buffer
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-03-30,2027-03-30,T14;T26,
+T16,All,Training,Recruiter training,TalentBridge,2027-03-26,2027-03-30,T04;T07,Good Friday 26 Mar and Easter Monday 29 Mar – see risks.md
+T17,All,Go-live,Go-live,Both,2027-04-06,2027-04-06,T15;T16,Client said flexible if security review takes longer – see risks.md
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-04-07,2027-04-13,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-04-20,2027-04-20,T18,

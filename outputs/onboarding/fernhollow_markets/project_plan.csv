@@ -1,0 +1,21 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Decide pilot vs all stores and store manager access
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T03,All,Kickoff,Send branding assets,Client,2027-01-07,2027-01-08,T02,COMPRESSED (was 5 days) – logo + green colour
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-01-07,2027-01-08,T02,COMPRESSED (was 5 days) – include store managers and train-the-trainer attendees
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-01-11,2027-01-12,T03,COMPRESSED (was 5 days) – mobile first
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-01-07,2027-01-12,T01,COMPRESSED (was 10 days) – 1 short assessment (15 min max) for all store roles
+T07,All,Configuration,Build assessments,TalentBridge,2027-01-13,2027-01-14,T06,COMPRESSED (was 5 days)
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-01-13,2027-01-14,T05,COMPRESSED (was 3 days)
+T09,All,Configuration,Approve email texts (base language),Client,2027-01-15,2027-01-18,T08,COMPRESSED (was 5 days) – English only
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-01-07,2027-01-08,T01,COMPRESSED (was 5 days) – Hirelane; IT contact name to confirm
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-01-11,2027-01-14,T10,COMPRESSED (was 10 days) – auto invite on apply + results back into Hirelane
+T12,All,Integration,End-to-end integration test,Both,2027-01-15,2027-01-18,T11,COMPRESSED (was 5 days)
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-01-19,2027-01-25,T07;T09;T12,
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-01-26,2027-02-01,T13,
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-02-08,2027-02-08,T14,
+T16,All,Training,Train-the-trainer session,TalentBridge,2027-02-05,2027-02-08,T04;T07,Replaces recruiter training – 300+ store managers to train
+T20,All,Training,Record training video,TalentBridge,2027-01-26,2027-02-01,T07,Internal only – not offered to client until agreed
+T17,All,Go-live,Go-live,Both,2027-02-15,2027-02-15,T15;T16,
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-02-16,2027-02-22,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-03-01,2027-03-01,T18,

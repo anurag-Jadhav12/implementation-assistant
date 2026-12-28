@@ -1,0 +1,33 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-07,2027-01-07,,Wave 2 (Netherlands) go-live date to confirm
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-07,2027-01-07,T01,
+T03,All,Kickoff,Send branding assets,Client,2027-01-12,2027-01-18,T02,Logo + purple colour (HEX)
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-01-19,2027-01-25,T02,Around 110 home managers – UK and NL
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-01-19,2027-01-25,T03,
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-01-12,2027-01-25,T01,Values / attitude test (all care roles – mobile – 10 min max) + clinical knowledge test for nurses
+T07,All,Configuration,Build assessments,TalentBridge,2027-01-26,2027-02-01,T06,
+T08,W1,Configuration,Configure candidate email templates,TalentBridge,2027-01-28,2027-02-01,T05,
+T09,W1,Configuration,Approve email texts (base language: English),Client,2027-02-02,2027-02-08,T08,
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-01-19,2027-01-25,T01,Talvera ATS – IT contact not named yet
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-01-26,2027-02-08,T10,Results back into Talvera
+T12,All,Integration,End-to-end integration test,Both,2027-02-09,2027-02-15,T11,
+T13,W1,Testing,User acceptance testing (client tests everything),Client,2027-02-16,2027-02-22,T07;T09;T12,
+T14,W1,Testing,Fix testing feedback,TalentBridge,2027-02-23,2027-03-01,T13,
+T20,W1,Testing,Clinical lead sign-off – nurse clinical knowledge test,Client,2027-02-16,2027-03-01,T07,default duration – confirm with client; sales said yes
+T15,W1,Testing,Final sign-off and go / no-go,Both,2027-03-08,2027-03-08,T14;T20,
+T21,W1,Training,Record training video,TalentBridge,2027-02-23,2027-03-01,T07,Internal – 110 home managers
+T16,W1,Training,Train-the-trainer session,TalentBridge,2027-03-05,2027-03-08,T04;T07,Replaces recruiter training – 100+ home managers
+T17,W1,Go-live,Go-live,Both,2027-03-15,2027-03-15,T15;T16,Wave 1 – UK
+T18,W1,Hypercare,Daily check-ins in the first week,TalentBridge,2027-03-16,2027-03-22,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-03-29,2027-03-29,T18,
+W2-T08,W2,Configuration,Configure candidate email templates,TalentBridge,G2-6w-2d,G2-6w,T05,New language: Dutch
+W2-T09,W2,Configuration,Approve email texts (base language: English),Client,G2-5w-4d,G2-5w,W2-T08,
+W2-T22,W2,Configuration,Translate candidate texts – Dutch,TalentBridge,G2-5w-4d,G2-5w,W2-T08,late changes to base text must be re-translated
+W2-T23,W2,Configuration,Review translation – Dutch,Client,G2-4w-4d,G2-4w,W2-T22;W2-T09,
+W2-T13,W2,Testing,User acceptance testing (client tests everything),Client,G2-3w-4d,G2-3w,T07;W2-T09;T12;W2-T23,
+W2-T14,W2,Testing,Fix testing feedback,TalentBridge,G2-2w-4d,G2-2w,W2-T13,
+W2-T24,W2,Testing,Works council sign-off – use of TalentBridge in the Netherlands,Client,G2-2w-9d,G2-2w,T07;W2-T23,default duration – confirm with client; see risks R1
+W2-T15,W2,Testing,Final sign-off and go / no-go,Both,G2-1w,G2-1w,W2-T14;W2-T24,
+W2-T16,W2,Training,Train-the-trainer session,TalentBridge,G2-1w-1d,G2-1w,T04;T07,Netherlands home managers
+W2-T17,W2,Go-live,Go-live,Both,G2,G2,W2-T15;W2-T16,Wave 2 – Netherlands; go-live date to confirm ("a bit later – maybe May")
+W2-T18,W2,Hypercare,Daily check-ins in the first week,TalentBridge,G2+1w-4d,G2+1w,W2-T17,

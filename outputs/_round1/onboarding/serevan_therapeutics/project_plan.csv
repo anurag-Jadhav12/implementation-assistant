@@ -1,0 +1,28 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Kickoff date = first working day at least 5 working days after today (closure 24 Dec – 1 Jan skipped)
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T20,All,Kickoff,Sign data processing agreement,Both,2027-01-13,2027-02-09,T01,Legal says 2-4 weeks – planned at 4 weeks; DPA must be signed before configuration starts
+T21,All,Kickoff,Complete security questionnaire (~180 questions),Both,2027-01-13,2027-02-09,T01,Required by DPO before any candidate data goes in; duration is a planning assumption
+T27,All,Kickoff,Decide on French for lab technician roles in Belgium,Client,2027-01-07,2027-01-29,T01,Client said they will decide in January
+T03,All,Kickoff,Send branding assets,Client,2027-02-03,2027-02-09,T02,
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-02-10,2027-02-16,T02,Include the ~60 SSO users (recruiters + hiring managers) and UAT testers
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-02-10,2027-02-16,T03;T20;T21,Starts only after DPA signed and security questionnaire complete
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-02-03,2027-02-16,T01,IT track: coding test; clinical track: scientific reasoning test + structured video interview; no AI scoring on video
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-02-10,2027-02-16,T01,Corvel Talent Suite – custom setup
+T07,All,Configuration,Build assessments,TalentBridge,2027-02-17,2027-02-23,T06;T20,Configuration – DPA must be signed first
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-02-19,2027-02-23,T05,
+T22,All,Configuration,Configure data settings (EU-only storage; delete candidate video after 6 months; no AI scoring on video),TalentBridge,2027-02-19,2027-02-23,T20;T21,DPO requirements – confirm we can meet them (see risks.md R2); duration is a planning assumption
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-02-17,2027-03-02,T10;T20,Custom Corvel setup – integration might be tricky
+T09,All,Configuration,Approve email texts (English),Client,2027-02-24,2027-03-02,T08,
+T23,All,Configuration,Translate candidate texts – French,TalentBridge,2027-02-24,2027-03-02,T08;T27,CONDITIONAL – only if French confirmed; translates draft texts from T08 in parallel with T09 – re-check any changes from approval
+T24,All,Configuration,Review translation – French,Client,2027-03-03,2027-03-09,T09;T23,CONDITIONAL – only if French confirmed
+T12,All,Integration,End-to-end integration test,Both,2027-03-03,2027-03-09,T11,
+T25,All,Configuration,Set up SSO,Both,2027-03-03,2027-03-09,T04;T20,SSO for recruiters + hiring managers (~60 users); tested in T13
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-03-10,2027-03-16,T07;T09;T12;T22;T24;T25,Includes SSO login and data settings
+T26,All,Testing,QA sign-off of all content,Client,2027-03-10,2027-03-23,T07;T09;T24,QA needs 2 weeks; runs in parallel with UAT and fixes; changes from T14 must be re-checked by QA before T15
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-03-17,2027-03-23,T13,
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-03-30,2027-03-30,T14;T26,
+T16,All,Training,Recruiter training,TalentBridge,2027-03-26,2027-03-30,T04;T07;T25,Hiring managers in scope? – to confirm
+T17,All,Go-live,Go-live,Both,2027-04-06,2027-04-06,T15;T16,Client said date is flexible if security review takes longer
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-04-07,2027-04-13,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-04-20,2027-04-20,T18,

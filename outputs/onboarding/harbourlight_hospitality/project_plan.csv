@@ -1,0 +1,23 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T03,All,Kickoff,Send branding assets,Client,2027-01-07,2027-01-13,T02,Logo confirmed in notes; colours to confirm
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-01-14,2027-01-20,T02,
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-01-14,2027-01-20,T03,
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-01-07,2027-01-20,T01,Personality + English test? to confirm
+T07,All,Configuration,Build assessments,TalentBridge,2027-01-21,2027-01-27,T06,
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-01-25,2027-01-27,T05,
+T09,All,Configuration,Approve email texts (base language),Client,2027-01-28,2027-02-03,T08,English as working base – to confirm
+T21,All,Configuration,Translate candidate texts – [TO CONFIRM language],TalentBridge,2027-01-28,2027-02-03,T08,CONDITIONAL – languages not named; one task per language once confirmed; late changes to base text must be re-translated
+T22,All,Configuration,Review translation – [TO CONFIRM language],Client,2027-02-04,2027-02-10,T21;T09,CONDITIONAL – languages not named; one task per language once confirmed
+T20,All,Integration,Confirm which ATS and integration needs,Client,2027-01-07,2027-01-13,T01,ATS not named and integration unclear
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-01-14,2027-01-20,T20,
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-01-21,2027-02-03,T10,
+T12,All,Integration,End-to-end integration test,Both,2027-02-04,2027-02-10,T11,
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-02-11,2027-02-17,T07;T09;T12;T22,
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-02-18,2027-02-24,T13,
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-03-03,2027-03-03,T14,
+T16,All,Training,Recruiter training,TalentBridge,2027-03-01,2027-03-03,T04;T07,
+T17,All,Go-live,Go-live,Both,2027-03-10,2027-03-10,T15;T16,PROPOSED go-live – client asked for 2027-01-11
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-03-11,2027-03-17,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-03-24,2027-03-24,T18,

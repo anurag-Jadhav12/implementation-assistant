@@ -1,0 +1,21 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Kickoff = first working day 5+ working days after 2026-12-21 (closure 24 Dec – 1 Jan); later than G-9w so plan is compressed
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T20,All,Security,Complete security questionnaire (incl. where Morocco site data is stored),Both,2027-01-06,2027-01-08,T01,COMPRESSED – must be done before T05; data storage answer owed by sales
+T21,All,Security,Sign data processing agreement,Both,2027-01-06,2027-01-08,T01,COMPRESSED – must be done before T05
+T03,All,Kickoff,Send branding assets,Client,2027-01-06,2027-01-08,T02,COMPRESSED – guide due G-8w (2027-01-04) is before kickoff; moved to 2027-01-08
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-01-06,2027-01-11,T02,COMPRESSED – 25 recruiters across 5 sites
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-01-08,2027-01-11,T03;T20;T21,COMPRESSED – No ATS – TalentBridge is the main tool
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-01-06,2027-01-11,T01,COMPRESSED – situational judgement (FR + ES); typing test; voice recording; FR & ES language level check
+T07,All,Configuration,Build assessments,TalentBridge,2027-01-11,2027-01-18,T06,
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-01-13,2027-01-18,T05,
+T09,All,Configuration,Approve email texts (base language),Client,2027-01-18,2027-01-25,T08,Base language assumed French – to confirm
+T22,All,Configuration,Translate candidate texts – Spanish,TalentBridge,2027-01-25,2027-01-28,T09,COMPRESSED – guide due G-5w equals T09 due; starts after T09 and shortened to 3 days
+T23,All,Configuration,Review translation – Spanish,Client,2027-01-28,2027-02-01,T22,COMPRESSED – shortened to 2 days to keep G-4w due date
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-02-01,2027-02-08,T07;T09;T23,Include tests on old Android phones and low bandwidth
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-02-08,2027-02-15,T13,
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-02-19,2027-02-22,T14,
+T16,All,Training,Recruiter training,TalentBridge,2027-02-17,2027-02-22,T04;T07,25 recruiters across 5 sites
+T17,All,Go-live,Go-live,Both,2027-02-26,2027-03-01,T15;T16,All sites at once
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-03-01,2027-03-08,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-03-12,2027-03-15,T18,

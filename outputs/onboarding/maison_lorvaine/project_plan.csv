@@ -1,0 +1,33 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,
+T03,All,Kickoff,Send branding assets,Client,2027-02-01,2027-02-05,T02,Brand book – font files – images (no stock photos) – HEX for Pantone colours
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-02-08,2027-02-12,T02,
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-02-08,2027-02-12,T03,
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-02-01,2027-02-12,T01,3 assessments: boutique sales advisor (situational judgement + video) – boutique manager – HQ generic
+T07,All,Configuration,Build assessments,TalentBridge,2027-02-15,2027-02-19,T06,
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-02-17,2027-02-19,T05,
+T09,All,Configuration,Approve email texts (base language),Client,2027-02-22,2027-02-26,T08,English as working base language – to confirm
+T20,All,Configuration,Translate candidate texts – French,TalentBridge,2027-02-22,2027-02-26,T08,late changes to base text must be re-translated
+T21,All,Configuration,Review translation – French,Client,2027-03-01,2027-03-05,T20;T09,
+T22,All,Configuration,Translate candidate texts – Italian,TalentBridge,2027-02-22,2027-02-26,T08,late changes to base text must be re-translated
+T23,All,Configuration,Review translation – Italian,Client,2027-03-01,2027-03-05,T22;T09,
+T24,All,Configuration,Translate candidate texts – Japanese,TalentBridge,2027-02-22,2027-02-26,T08,late changes to base text must be re-translated
+T25,All,Configuration,Review translation – Japanese,Client,2027-03-01,2027-03-05,T24;T09,Japan reviewer not named yet
+T26,All,Configuration,Translate candidate texts – Arabic,TalentBridge,2027-02-22,2027-02-26,T08,late changes to base text must be re-translated
+T27,All,Configuration,Review translation – Arabic,Client,2027-03-01,2027-03-05,T26;T09,
+T28,All,Configuration,Check right-to-left display,TalentBridge,2027-03-04,2027-03-05,T26,Arabic – sales said yes without checking
+T29,All,Configuration,Brand approval of candidate pages,Client,2027-02-15,2027-02-19,T05,Brand-critical client
+T30,All,Configuration,Record videos,Client,2027-02-15,2027-02-26,T06,default duration – confirm with client; filmed by client staff in each country
+T31,All,Configuration,Add videos to assessments,TalentBridge,2027-03-03,2027-03-05,T30;T07,
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-02-08,2027-02-12,T01,Orbitas Recruit – version to confirm (Luca Ferrandi)
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-02-15,2027-02-26,T10,
+T12,All,Integration,End-to-end integration test,Both,2027-03-01,2027-03-05,T11,
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-03-08,2027-03-12,T07;T09;T12;T21;T23;T25;T27;T28;T29;T31,
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-03-15,2027-03-19,T13,
+T32,All,Testing,Legal sign-off – candidate privacy notice in 5 languages,Client,2027-03-08,2027-03-19,T09;T21;T23;T25;T27,default duration – confirm with client
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-03-26,2027-03-26,T14;T32,Good Friday (UK holiday)
+T16,All,Training,Recruiter training,TalentBridge,2027-03-24,2027-03-26,T04;T07,
+T17,All,Go-live,Go-live,Both,2027-04-02,2027-04-02,T15;T16,
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-04-05,2027-04-09,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-04-16,2027-04-16,T18,

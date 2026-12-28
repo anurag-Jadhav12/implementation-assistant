@@ -1,0 +1,22 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Kickoff date per guide rule 7 (TalentBridge closed 24 Dec - 1 Jan); later than G-9w so plan is compressed
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,Kickoff date per guide rule 7
+T03,All,Kickoff,Send branding assets,Client,2027-01-06,2027-01-11,T02,COMPRESSED - guide due 2026-12-21 is before kickoff; 3 days instead of 5; logo + green colour
+T04,All,Kickoff,Send recruiter list and user roles,Client,2027-01-06,2027-01-13,T02,COMPRESSED - guide due 2026-12-28 is before kickoff; include whether store managers need a TalentBridge login
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,2027-01-11,2027-01-14,T03,COMPRESSED - guide due 2026-12-28; 3 days instead of 5; mobile first
+T06,All,Configuration,Agree assessment content and scoring,Both,2027-01-06,2027-01-18,T01,COMPRESSED - guide due 2026-12-28; 8 days instead of 10; 1 assessment for all store roles (15 min max)
+T07,All,Configuration,Build assessments,TalentBridge,2027-01-18,2027-01-25,T06,COMPRESSED - guide due 2027-01-04
+T08,All,Configuration,Configure candidate email templates,TalentBridge,2027-01-14,2027-01-19,T05,COMPRESSED - guide due 2027-01-04
+T09,All,Configuration,Approve email texts (English),Client,2027-01-19,2027-01-26,T08,COMPRESSED - guide due 2027-01-11; English only so no translation tasks
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,2027-01-06,2027-01-11,T01,COMPRESSED - guide due 2026-12-28; 3 days instead of 5; Hirelane; IT contact name still to come from client
+T11,All,Integration,Configure ATS integration,TalentBridge,2027-01-11,2027-01-21,T10,COMPRESSED - guide due 2027-01-11; 8 days instead of 10; Hirelane auto-invite + results write-back (capability to check)
+T12,All,Integration,End-to-end integration test,Both,2027-01-21,2027-01-26,T11,COMPRESSED - guide due 2027-01-18; 3 days instead of 5
+T13,All,Testing,User acceptance testing (client tests everything),Client,2027-01-26,2027-02-02,T07;T09;T12,COMPRESSED - guide due 2027-01-25; test on mobile
+T14,All,Testing,Fix testing feedback,TalentBridge,2027-02-02,2027-02-05,T13,COMPRESSED - guide due 2027-02-01; 3 days instead of 5
+T21,All,Testing,Pilot group - 20 stores (only if confirmed at kickoff),Client,2027-02-02,2027-02-05,T13,Conditional: client unsure about pilot; remove if full rollout confirmed; duration to confirm
+T15,All,Testing,Final sign-off and go / no-go,Both,2027-02-05,2027-02-08,T14;T21,Guide date kept (G-1w)
+T16,All,Training,Train-the-trainer session,TalentBridge,2027-02-03,2027-02-08,T04;T07,Replaces standard recruiter training (300+ store managers); guide T16 dates kept
+T20,All,Training,Recorded training video,TalentBridge,2027-02-03,2027-02-08,T04;T07,Replaces standard recruiter training (300+ store managers); format not yet confirmed to client; guide T16 dates kept
+T17,All,Go-live,Go-live,Both,2027-02-12,2027-02-15,T15;T16;T20,Client hard deadline; Easter hiring starts end of Feb
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,2027-02-15,2027-02-22,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,2027-02-26,2027-03-01,T18,

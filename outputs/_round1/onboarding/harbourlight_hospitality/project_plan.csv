@@ -1,0 +1,23 @@
+id,wave,phase,task,owner,start_date,due_date,depends_on,notes
+T01,All,Kickoff,Kickoff meeting,Both,2027-01-06,2027-01-06,,Go-live date to confirm – requested 2027-01-11 is NOT REALISTIC; earliest realistic 2027-03-10 (see risks.md); first working day 5+ working days after today skipping the 24 Dec–1 Jan closure
+T02,All,Kickoff,Send client checklist and plan,TalentBridge,2027-01-06,2027-01-06,T01,Sent the same day after the kickoff meeting (guide rule 7)
+T03,All,Kickoff,Send branding assets,Client,G-8w-4d,G-8w,T02,Notes: 'they have a logo'; UNREALISTIC – see risks.md (2027-01-11 go-live needs due 2026-11-16)
+T04,All,Kickoff,Send recruiter list and user roles,Client,G-7w-4d,G-7w,T02,Number of users unknown – if 100+ replace T16 with train-the-trainer + recorded video; UNREALISTIC – see risks.md (due 2026-11-23)
+T05,All,Configuration,Configure branding and candidate pages,TalentBridge,G-7w-4d,G-7w,T03,UNREALISTIC – see risks.md (due 2026-11-23)
+T06,All,Configuration,Agree assessment content and scoring,Both,G-7w-9d,G-7w,T01,Scope unclear: 'personality + english test?' for reception / housekeeping / F&B / kitchen; UNREALISTIC – see risks.md (due 2026-11-23)
+T07,All,Configuration,Build assessments,TalentBridge,G-6w-4d,G-6w,T06,UNREALISTIC – see risks.md (due 2026-11-30)
+T08,All,Configuration,Configure candidate email templates,TalentBridge,G-6w-2d,G-6w,T05,UNREALISTIC – see risks.md (due 2026-11-30)
+T09,All,Configuration,Approve email texts (base language),Client,G-5w-4d,G-5w,T08,Base language to confirm; UNREALISTIC – see risks.md (due 2026-12-07)
+T21,All,Configuration,Translate candidate texts – [LANGUAGE TO CONFIRM],TalentBridge,G-5w-4d,G-5w,T08,Languages unknown ('the usual ones') – one translate + one review task per extra language once confirmed; depends on T08 not T09 because T09 is due the same day (see risks.md); UNREALISTIC – see risks.md (due 2026-12-07)
+T22,All,Configuration,Review translation – [LANGUAGE TO CONFIRM],Client,G-4w-4d,G-4w,T21,Repeat per extra language; UNREALISTIC – see risks.md (due 2026-12-14)
+T20,All,Integration,Confirm which ATS and integration needs,Client,G-8w-4d,G-8w,T01,ATS unknown ('not sure which'); duration not set in guide – 5 days assumed; UNREALISTIC – see risks.md (due 2026-11-16)
+T10,All,Integration,Provide ATS sandbox access and technical contact,Client,G-7w-4d,G-7w,T01;T20,Remove T10–T12 if no integration is wanted; UNREALISTIC – see risks.md (due 2026-11-23)
+T11,All,Integration,Configure ATS integration,TalentBridge,G-5w-9d,G-5w,T10,UNREALISTIC – see risks.md (due 2026-12-07)
+T12,All,Integration,End-to-end integration test,Both,G-4w-4d,G-4w,T11,UNREALISTIC – see risks.md (due 2026-12-14)
+T13,All,Testing,User acceptance testing (client tests everything),Client,G-3w-4d,G-3w,T07;T09;T12;T22,UNREALISTIC – see risks.md (due 2026-12-21 = today)
+T14,All,Testing,Fix testing feedback,TalentBridge,G-2w-4d,G-2w,T13,UNREALISTIC – see risks.md (due 2026-12-28 during TalentBridge closure)
+T15,All,Testing,Final sign-off and go / no-go,Both,G-1w,G-1w,T14,UNREALISTIC – see risks.md (due 2027-01-04 before kickoff)
+T16,All,Training,Recruiter training,TalentBridge,G-1w-2d,G-1w,T04;T07,UNREALISTIC – see risks.md (due 2027-01-04 before kickoff)
+T17,All,Go-live,Go-live,Both,G,G,T15;T16,Requested 2027-01-11 – UNREALISTIC – see risks.md (dependencies cannot be met); earliest realistic 2027-03-10
+T18,All,Hypercare,Daily check-ins in the first week,TalentBridge,G+1d,G+1w,T17,
+T19,All,Handover,Handover meeting to Customer Success Manager,Both,G+2w,G+2w,T18,
