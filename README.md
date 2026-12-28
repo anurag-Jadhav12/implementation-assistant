@@ -71,7 +71,7 @@ The agent doesn't invent a contact name or a list of languages. Both become bloc
 > You're right: an outdated year and a link to your old careers page in the invitation footer isn't how Tolbury should come across to candidates, and you shouldn't have to spot it yourself. I'm sorry. […] When both corrections will be live: [CHECK WITH TEAM]. […] I'll update you by 12:00 tomorrow (Friday 5 February).
 
 ## Results: I tested it, I didn't just trust it
-I wrote an answer key (`tests/expected.md`) and yes/no checklists (`tests/checklist_*.md`) **before** scoring. Then I had every output scored by an independent AI reviewer that didn't write it, and ran automatic checks for dates, word counts and promise words (`tests/check_*.sh`). After round 1, I improved the instructions **once**, reran everything, and scored it again with new reviewers.
+**Before** scoring, I had AI draft an answer key (`tests/expected.md`), which I checked, and yes/no checklists (`tests/checklist_*.md`). Then I had every output scored by an independent AI reviewer that didn't write it, and ran automatic checks for dates, word counts and promise words (`tests/check_*.sh`). After round 1, I improved the instructions **once**, reran everything, and scored it again with new reviewers.
 
 | Agent | Test cases | Round 1 | Round 2 (after improving the instructions) |
 |---|---|---|---|
